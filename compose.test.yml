@@ -1,0 +1,13 @@
+name: team6-test
+
+services:
+    db:
+        image: postgres:19
+        ports:
+            - "127.0.0.1:5432:5432"
+        environment:
+            POSTGRES_DB: team6-test
+            POSTGRES_USER: team6-test
+            POSTGRES_PASSWORD: team6-test
+        tmpfs:
+            - /var/lib/postgresql
